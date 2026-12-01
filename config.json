@@ -1,6 +1,6 @@
 {
-	"xls_file_path":"./template/样本2025.xlsx",
-	
-	"word_template_path":"./template/模板.docx"
-	
+  "word_template_path": "template/SRC模板.docx",
+  "report_mode": "internal",
+  "vulnerability_heading_level": 3,
+  "output_dir": "report"
 }

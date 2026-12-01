@@ -1,4 +1,35 @@
-# created by virtualenv automatically
-.venv
-report
-.idea
+# Python / editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+
+# Reports, customer inputs and local configuration
+report/
+output/
+examples/output/
+private/
+local/
+legacy_backup/
+.src-reporter-*/
+config.local.json
+config.*.local.json
+*.xlsx
+*.log
+.env
+.env.*
+!.env.example
+~$*
+
+# Distribution / OS
+build/
+dist/
+*.egg-info/
+Thumbs.db
+.DS_Store
