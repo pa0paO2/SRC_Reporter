@@ -1,0 +1,7 @@
+{
+  "word_template_path": "../template/SRC模板.docx",
+  "vulnerability_heading_level": 3,
+  "report_mode": "internal",
+  "required_fields": ["公司名称", "日期", "测试人"],
+  "output_dir": "output"
+}
